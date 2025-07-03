@@ -9,7 +9,7 @@
           "title": "Pinecone Introduction",
           "topicActivities": [
             {
-              "activityId": "651d1cd0-774f0f97-bf619d55-8fcb4dcc",
+              "activityId": "b7449bf1-9f6fb70c-f88df5fa-99cdff71",
               "activityName": "PC-CT-PineconeIntro",
               "displayName": "Pinecone Introduction",
               "activityPath": "./modules/001-Pinecone Fundamentals/001-Pinecone Introduction/PC-CT-PineconeIntro.md",
@@ -22,7 +22,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -32,7 +32,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "64e07f16-857202d8-d4ee01dd-77b115e1",
+              "activityId": "cd1ce998-10164dc4-b439bd34-79c0d170",
               "activityName": "PC-VID-PineconeIntro",
               "displayName": "Pinecone Introduction Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/001-Pinecone Introduction/PC-VID-PineconeIntro.md",
@@ -45,7 +45,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -61,7 +61,7 @@
           "title": "Pinecone API and key permissions",
           "topicActivities": [
             {
-              "activityId": "a76cd3aa-f9be5933-4309fcee-74e2a9a7",
+              "activityId": "f97e35eb-cb554cef-ea48e4b5-8e0125fe",
               "activityName": "PC-CT-PineconeAPIandKeyPermissions",
               "displayName": "Pinecone API and key permissions",
               "activityPath": "./modules/001-Pinecone Fundamentals/002-Pinecone API and key permissions/PC-CT-PineconeAPIandKeyPermissions.md",
@@ -74,7 +74,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -84,7 +84,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "96b15ef8-be60c1d5-8f55a496-243f3241",
+              "activityId": "d029b0ee-bb9998f5-e714ef98-47554f09",
               "activityName": "PC-VID-PineconeAPIandKeyPermissions",
               "displayName": "Pinecone API and key permissions Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/002-Pinecone API and key permissions/PC-VID-PineconeAPIandKeyPermissions.md",
@@ -97,7 +97,7 @@
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -113,7 +113,7 @@
           "title": "Pinecone console and SDK",
           "topicActivities": [
             {
-              "activityId": "8d701af0-8f41f394-be7540e6-74c414a7",
+              "activityId": "c98e81a1-84b7cbf0-3f75d349-18649a20",
               "activityName": "PC-CT-PineconeConsoleAndSDK",
               "displayName": "Pinecone console and SDK",
               "activityPath": "./modules/001-Pinecone Fundamentals/003-Pinecone console and SDK/PC-CT-PineconeConsoleAndSDK.md",
@@ -126,7 +126,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -136,7 +136,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "7a855618-1eb33be9-5eafbeea-27cb6fd1",
+              "activityId": "f19130ff-4a41a77a-3d289b3d-fdc86be9",
               "activityName": "PC-VID-PineconeSDK",
               "displayName": "Pinecone SDK Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/003-Pinecone console and SDK/PC-VID-PineconeSDK.md",
@@ -149,7 +149,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -159,7 +159,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "fc04e577-c38cfe64-9f69ef65-8e813db9",
+              "activityId": "fee16713-4b2880e5-b024fc42-c0b19e4b",
               "activityName": "PC-VID-PineconeConsole",
               "displayName": "Pinecone console Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/003-Pinecone console and SDK/PC-VID-PineconeConsole.md",
@@ -172,7 +172,7 @@
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -188,7 +188,7 @@
           "title": "Index Management",
           "topicActivities": [
             {
-              "activityId": "d59e3e0c-f75d6d6b-bc9b7eb9-6ddc0172",
+              "activityId": "930f1371-e236abf6-6b14b372-d06a9bff",
               "activityName": "PC-CT-IndexManagement",
               "displayName": "Index Management",
               "activityPath": "./modules/001-Pinecone Fundamentals/004-Index Management/PC-CT-IndexManagement.md",
@@ -201,7 +201,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -211,7 +211,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "7d3dba57-a62623ef-6bfa84a6-ca817b2e",
+              "activityId": "ef221bd1-62b60111-f29d1f48-1c8ec8af",
               "activityName": "PC-VID-IndexManagement",
               "displayName": "Index Management Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/004-Index Management/PC-VID-IndexManagement.md",
@@ -224,7 +224,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -240,7 +240,7 @@
           "title": "Pinecone Vector DB Algorithms",
           "topicActivities": [
             {
-              "activityId": "1dee6440-92d07f62-3872beac-d640e8bf",
+              "activityId": "8e75e3f6-3d843ea5-5a71d8af-c56dc683",
               "activityName": "PC-CT-PineconeVectorDBAlgorithms",
               "displayName": "Pinecone Vector DB Algorithms",
               "activityPath": "./modules/001-Pinecone Fundamentals/005-Pinecone Vector DB Algorithms/PC-CT-PineconeVectorDBAlgorithms.md",
@@ -253,7 +253,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -263,7 +263,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "c6975dfd-112f2028-5ff9143d-c9c71f56",
+              "activityId": "2fe62084-aa2e429d-e8b5eec8-b6bc132d",
               "activityName": "PC-VID-PineconeVectorDBAlgorithms",
               "displayName": "Pinecone Vector DB Algorithms Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/005-Pinecone Vector DB Algorithms/PC-VID-PineconeVectorDBAlgorithms.md",
@@ -276,7 +276,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -292,7 +292,7 @@
           "title": "Selecting the Distance Metric",
           "topicActivities": [
             {
-              "activityId": "b960fa31-6ce48760-61a8049d-391794a4",
+              "activityId": "af75e94b-69ed3fd9-09a6ba73-ab550e67",
               "activityName": "PC-CT-SelectingTheDistanceMetric",
               "displayName": "Selecting the Distance Metric",
               "activityPath": "./modules/001-Pinecone Fundamentals/006-Selecting the Distance Metric/PC-CT-SelectingTheDistanceMetric.md",
@@ -305,7 +305,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -315,7 +315,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "778e13ac-1f95248a-0f496979-248481fe",
+              "activityId": "839d3150-32442792-dcae73cf-716a3a65",
               "activityName": "PC-VID-EuclideanDistanceMetric",
               "displayName": "Euclidean Distance Metric",
               "activityPath": "./modules/001-Pinecone Fundamentals/006-Selecting the Distance Metric/PC-VID-EuclideanDistanceMetric.md",
@@ -328,7 +328,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -338,7 +338,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "b10f5048-614d6854-defaec13-dab5af60",
+              "activityId": "666e5d52-b4c84734-8d1030d3-21af8254",
               "activityName": "PC-VID-InnerProductMetric",
               "displayName": "Inner Product Metric",
               "activityPath": "./modules/001-Pinecone Fundamentals/006-Selecting the Distance Metric/PC-VID-InnerProductMetric.md",
@@ -351,7 +351,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -361,7 +361,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "5ab79c10-5068a28a-65c3280f-2f222500",
+              "activityId": "24d3f1e1-5c0f9601-7793918e-f0f55975",
               "activityName": "PC-VID-CosineSimilarity",
               "displayName": "Cosine Similarity Metric",
               "activityPath": "./modules/001-Pinecone Fundamentals/006-Selecting the Distance Metric/PC-VID-CosineSimilarity.md",
@@ -374,7 +374,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -390,7 +390,7 @@
           "title": "Serverless Index and Pod-based index",
           "topicActivities": [
             {
-              "activityId": "0382c91a-b1af3ff6-491e2e6f-716a870e",
+              "activityId": "bd41d6e1-cc81dbbf-66bfe395-249630aa",
               "activityName": "PC-CT-ServerlessIndexandPodBasedIndex",
               "displayName": "Serverless Index and Pod-based index",
               "activityPath": "./modules/001-Pinecone Fundamentals/007-Serverless Index and Pod-based index/PC-CT-ServerlessIndexandPodBasedIndex.md",
@@ -403,7 +403,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -413,7 +413,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "6cde248a-2256d790-fc59cdd6-ec470921",
+              "activityId": "64ba0959-8028c922-d86656b2-e55378d8",
               "activityName": "PC-VID-ServerlessIndexandPodBasedIndex",
               "displayName": "Serverless Index and Pod-based index Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/007-Serverless Index and Pod-based index/PC-VID-ServerlessIndexandPodBasedIndex.md",
@@ -426,7 +426,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -442,7 +442,7 @@
           "title": "Creating an Index",
           "topicActivities": [
             {
-              "activityId": "79316a93-a2b28216-34eca599-12c1894f",
+              "activityId": "ff15361a-8e55a102-d58c9a1b-40946f63",
               "activityName": "PC-CT-CreatingIndex",
               "displayName": "Creating an Index",
               "activityPath": "./modules/001-Pinecone Fundamentals/008-Creating an Index/PC-CT-CreatingIndex.md",
@@ -455,7 +455,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -465,7 +465,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "77c5e5fd-82561c7c-b6cb35c6-60ce4014",
+              "activityId": "afc6587e-556a67c0-607a51d0-828f6bd8",
               "activityName": "PC-VID-CreatingIndex",
               "displayName": "Creating an Index Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/008-Creating an Index/PC-VID-CreatingIndex.md",
@@ -478,7 +478,7 @@
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -494,7 +494,7 @@
           "title": "Namespace",
           "topicActivities": [
             {
-              "activityId": "9a6a4438-50fbbd2f-39321d55-43c8449d",
+              "activityId": "56fcd4a8-5ac065d6-9189c732-933c0a03",
               "activityName": "PC-CT-Namespace",
               "displayName": "Namespace",
               "activityPath": "./modules/001-Pinecone Fundamentals/009-Namespace/PC-CT-Namespace.md",
@@ -507,7 +507,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -517,7 +517,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "548a23fd-0dae672c-16c8cd21-179e1889",
+              "activityId": "620d6b63-1377d09c-70674912-949c5b16",
               "activityName": "PC-VID-Namespace",
               "displayName": "Namespace Video",
               "activityPath": "./modules/001-Pinecone Fundamentals/009-Namespace/PC-VID-Namespace.md",
@@ -530,7 +530,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -540,16 +540,11 @@
               "urlAttachments": []
             }
           ]
-        },
-        {
-          "id": "20ef0f0c-8d0eea98-772412ce-a9b3b926",
-          "title": "NA",
-          "topicActivities": []
         }
       ],
       "moduleActivities": [
         {
-          "activityId": "55c5c9d1-c9e1b409-7f438432-a404964b",
+          "activityId": "8edac8c3-92ba607c-6df89381-9788c219",
           "activityName": "PC-LEC-PineconeFundamentalsOverview",
           "displayName": "Pinecone Fundamentals Overview",
           "activityPath": "./modules/001-Pinecone Fundamentals/PC-LEC-PineconeFundamentalsOverview.md",
@@ -562,7 +557,7 @@
           "duration": 60,
           "tags": [],
           "skills": [],
-          "createdAt": "2025-07-01T20:55:25.402Z",
+          "createdAt": "2025-07-03T14:01:12.321Z",
           "isReview": false,
           "isOptional": false,
           "maxScore": 0,
@@ -582,7 +577,7 @@
           "title": "Data Processing for Upsert",
           "topicActivities": [
             {
-              "activityId": "c6b663d0-6d4c75a4-c458be37-781bf4c7",
+              "activityId": "899673aa-cf464b6b-42c39c23-41b82727",
               "activityName": "PC-CT-DataProcessingForUpsert",
               "displayName": "Data Processing for Upsert",
               "activityPath": "./modules/002-Pinecone Operations/001-Data Processing for Upsert/PC-CT-DataProcessingForUpsert.md",
@@ -595,7 +590,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -605,7 +600,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "30d550ec-1cb08c92-0cafa4f9-33f45208",
+              "activityId": "370cf1d0-bfb6ecce-4d735824-96944892",
               "activityName": "PC-VID-DataProcessingForUpsert",
               "displayName": "Data Processing for Upsert Video",
               "activityPath": "./modules/002-Pinecone Operations/001-Data Processing for Upsert/PC-VID-DataProcessingForUpsert.md",
@@ -618,7 +613,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -634,7 +629,7 @@
           "title": "Adding, Updating, Upserting and Deleting Vectors",
           "topicActivities": [
             {
-              "activityId": "fe30b928-eec091e1-c4be453d-a76d8a4f",
+              "activityId": "0f9cea2b-688ea8ca-8447c3d3-00b0010d",
               "activityName": "PC-CT-VectorCRUD",
               "displayName": "Adding, Updating, Upserting and Deleting Vectors",
               "activityPath": "./modules/002-Pinecone Operations/002-Adding, Updating, Upserting and Deleting Vectors/PC-CT-VectorCRUD.md",
@@ -647,7 +642,7 @@
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -657,7 +652,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "c2bb85a3-ed181220-857caedb-5676716d",
+              "activityId": "0b18be5d-605e0399-863936da-0d8f11c5",
               "activityName": "PC-VID-VectorCRUDInsert",
               "displayName": "Inserting and Reading Data",
               "activityPath": "./modules/002-Pinecone Operations/002-Adding, Updating, Upserting and Deleting Vectors/PC-VID-VectorCRUDInsert.md",
@@ -670,7 +665,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -680,7 +675,7 @@
               "urlAttachments": []
             },
             {
-              "activityId": "9d5e4ac2-582aeda3-d1c1a8b0-05f7e695",
+              "activityId": "5582eec5-f82d3f7b-0f72a7b3-b90713cf",
               "activityName": "PC-VID-VectorCRUDUpdateDelete",
               "displayName": "Updating and Deleting Data",
               "activityPath": "./modules/002-Pinecone Operations/002-Adding, Updating, Upserting and Deleting Vectors/PC-VID-VectorCRUDUpdateDelete.md",
@@ -693,7 +688,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -709,7 +704,7 @@
           "title": "Adding Metadata",
           "topicActivities": [
             {
-              "activityId": "aa9f2a9a-129eced7-b42fba74-50eff2c8",
+              "activityId": "e634828e-a868da28-dffcbe29-a385d06f",
               "activityName": "PC-CT-Metadata",
               "displayName": "Adding Metadata",
               "activityPath": "./modules/002-Pinecone Operations/003-Adding Metadata/PC-CT-Metadata.md",
@@ -722,59 +717,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
-              "isReview": false,
-              "isOptional": false,
-              "maxScore": 0,
-              "githubRepositoryUrl": "",
-              "vsCodeExtensionUrl": "",
-              "artifactAttachments": [],
-              "urlAttachments": []
-            }
-          ]
-        },
-        {
-          "id": "20ef0f0c-8d0eea98-772412ce-a9b3b926",
-          "title": "NA",
-          "topicActivities": [
-            {
-              "activityId": "13b76c93-5c0462f8-a104f253-68c7b1eb",
-              "activityName": "PC-AM-UpsertingData",
-              "displayName": "Upserting the data into the pincone Index",
-              "activityPath": "./modules/002-Pinecone Operations/004-NA/PC-AM-UpsertingData.md",
-              "activityURL": "https://dev.azure.com/Revature-Technology/Technology-Engineering/_git/TTSP%20-%20Building%20RAG%20Solutions%20with%20Pinecone?path=/assignments/PC-AM-UpsertingData.md&version=GBmain",
-              "activityType": "Assignment",
-              "type": "ACT009",
-              "description": "An assignment that allows associates to practice coding skills in Building RAG Solutions with Pinecone",
-              "instruction": "Complete the assignment. Use the provided instructions and examples to guide you.",
-              "trainerNotes": "",
-              "duration": 30,
-              "tags": [],
-              "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
-              "isReview": false,
-              "isOptional": false,
-              "maxScore": 0,
-              "githubRepositoryUrl": "",
-              "vsCodeExtensionUrl": "",
-              "artifactAttachments": [],
-              "urlAttachments": []
-            },
-            {
-              "activityId": "c4c63368-bf6c3abc-cdd9536c-d8bf6e47",
-              "activityName": "PC-AM-SemanticSearchPinecone",
-              "displayName": "Semantic search using pinecone",
-              "activityPath": "./modules/002-Pinecone Operations/004-NA/PC-AM-SemanticSearchPinecone.md",
-              "activityURL": "https://dev.azure.com/Revature-Technology/Technology-Engineering/_git/TTSP%20-%20Building%20RAG%20Solutions%20with%20Pinecone?path=/assignments/PC-AM-SemanticSearch.md&version=GBmain",
-              "activityType": "Assignment",
-              "type": "ACT009",
-              "description": "An assignment that allows associates to practice coding skills in Building RAG Solutions with Pinecone",
-              "instruction": "Complete the assignment. Use the provided instructions and examples to guide you.",
-              "trainerNotes": "",
-              "duration": 60,
-              "tags": [],
-              "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -790,10 +733,10 @@
           "title": "Querying the Index and Namespace",
           "topicActivities": [
             {
-              "activityId": "71ef244b-5fab4c39-f74875c2-a3ee9068",
+              "activityId": "71b1ce7f-2415e587-facb74b6-d3e57237",
               "activityName": "PC-CT-QueryingIndexAndNamespace",
               "displayName": "Querying the Index and Namespace",
-              "activityPath": "./modules/002-Pinecone Operations/005-Querying the Index and Namespace/PC-CT-QueryingIndexAndNamespace.md",
+              "activityPath": "./modules/002-Pinecone Operations/004-Querying the Index and Namespace/PC-CT-QueryingIndexAndNamespace.md",
               "activityURL": "https://docs.pinecone.io/guides/search/search-overview",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
@@ -803,7 +746,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -813,10 +756,10 @@
               "urlAttachments": []
             },
             {
-              "activityId": "8689fd03-51981555-2a3817d2-394bfc49",
+              "activityId": "f5987341-6749c546-0f23f13c-fb4d7f06",
               "activityName": "PC-VID-QueryingIndexAndNamespace",
               "displayName": "Querying the Index and Namespace Video",
-              "activityPath": "./modules/002-Pinecone Operations/005-Querying the Index and Namespace/PC-VID-QueryingIndexAndNamespace.md",
+              "activityPath": "./modules/002-Pinecone Operations/004-Querying the Index and Namespace/PC-VID-QueryingIndexAndNamespace.md",
               "activityURL": "https://youtu.be/iWzjI0ubQEU?list=PLRLVhGQeJDTLiw-ZJpgUtZW-bseS2gq9-",
               "activityType": "Lesson - Video",
               "type": "ACT0061",
@@ -826,7 +769,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -842,10 +785,10 @@
           "title": "Metadata Filtering",
           "topicActivities": [
             {
-              "activityId": "469121b6-3818052d-aa0052bb-3b56e36c",
+              "activityId": "d3490bfc-e105f01c-4e0d50c0-afb03463",
               "activityName": "PC-CT-MetadataFiltering",
               "displayName": "Metadata Filtering",
-              "activityPath": "./modules/002-Pinecone Operations/006-Metadata Filtering/PC-CT-MetadataFiltering.md",
+              "activityPath": "./modules/002-Pinecone Operations/005-Metadata Filtering/PC-CT-MetadataFiltering.md",
               "activityURL": "https://docs.pinecone.io/guides/search/filter-by-metadata",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
@@ -855,7 +798,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -865,10 +808,10 @@
               "urlAttachments": []
             },
             {
-              "activityId": "f68dcb13-d9a0e112-89237984-7ae1d859",
+              "activityId": "929caa9d-7e895856-ecebce63-33b0f05e",
               "activityName": "PC-VID-MetadataFiltering",
               "displayName": "Metadata Filtering Video",
-              "activityPath": "./modules/002-Pinecone Operations/006-Metadata Filtering/PC-VID-MetadataFiltering.md",
+              "activityPath": "./modules/002-Pinecone Operations/005-Metadata Filtering/PC-VID-MetadataFiltering.md",
               "activityURL": "https://www.youtube.com/watch?v=tn_Y19oB5bs&pp=ygURcGluZWNvbmUgbWV0YWRhdGE%3D",
               "activityType": "Lesson - Video",
               "type": "ACT0061",
@@ -878,7 +821,7 @@
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -894,10 +837,10 @@
           "title": "Backup and Collections Overview",
           "topicActivities": [
             {
-              "activityId": "4cd1967c-b93bb669-5dad0bbc-c283e2bb",
+              "activityId": "2d5f4882-03acedbd-c7291276-15430d69",
               "activityName": "PC-CT-BackupAndCollections",
               "displayName": "Backup and Collections Overview",
-              "activityPath": "./modules/002-Pinecone Operations/007-Backup and Collections Overview/PC-CT-BackupAndCollections.md",
+              "activityPath": "./modules/002-Pinecone Operations/006-Backup and Collections Overview/PC-CT-BackupAndCollections.md",
               "activityURL": "https://dev.azure.com/Revature-Technology/Technology-Engineering/_git/TTSP%20-%20Building%20RAG%20Solutions%20with%20Pinecone?path=/written_content/PC-CT-BackupAndCollections.md&version=GBmain",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
@@ -907,7 +850,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -923,10 +866,10 @@
           "title": "Performance Optimization",
           "topicActivities": [
             {
-              "activityId": "aa38d009-bcf7f35b-a6c79ffc-dfedfd40",
+              "activityId": "35bd57cf-a495aaad-44a35666-3126ab0a",
               "activityName": "PC-CT-PerformanceOptimization",
               "displayName": "Performance Optimization",
-              "activityPath": "./modules/002-Pinecone Operations/008-Performance Optimization/PC-CT-PerformanceOptimization.md",
+              "activityPath": "./modules/002-Pinecone Operations/007-Performance Optimization/PC-CT-PerformanceOptimization.md",
               "activityURL": "https://docs.pinecone.io/troubleshooting/best-practices",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
@@ -936,7 +879,7 @@
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -946,10 +889,10 @@
               "urlAttachments": []
             },
             {
-              "activityId": "a3fa8ead-dd73fcd5-0dcf07e9-139ffd67",
+              "activityId": "32e12671-0f78ee67-48729cea-d8aeba62",
               "activityName": "PC-VID-PerformanceOptimization",
               "displayName": "Performance Optimization Video",
-              "activityPath": "./modules/002-Pinecone Operations/008-Performance Optimization/PC-VID-PerformanceOptimization.md",
+              "activityPath": "./modules/002-Pinecone Operations/007-Performance Optimization/PC-VID-PerformanceOptimization.md",
               "activityURL": "https://www.youtube.com/watch?v=2bnAOGVPEqQ",
               "activityType": "Lesson - Video",
               "type": "ACT0061",
@@ -959,7 +902,7 @@
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-07-01T20:55:25.402Z",
+              "createdAt": "2025-07-03T14:01:12.321Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
@@ -973,7 +916,7 @@
       ],
       "moduleActivities": [
         {
-          "activityId": "e9c13b60-eb2d2379-2cffed56-d90fc8d2",
+          "activityId": "a914eb31-05d438ed-eefe9632-99d3980c",
           "activityName": "PC-VID-IndexesAndCollections",
           "displayName": "Indexes and Collections Overview Video",
           "activityPath": "./modules/002-Pinecone Operations/PC-VID-IndexesAndCollections.md",
@@ -986,7 +929,7 @@
           "duration": 20,
           "tags": [],
           "skills": [],
-          "createdAt": "2025-07-01T20:55:25.402Z",
+          "createdAt": "2025-07-03T14:01:12.321Z",
           "isReview": false,
           "isOptional": false,
           "maxScore": 0,
@@ -1000,7 +943,7 @@
   ],
   "unitActivities": [
     {
-      "activityId": "94860f00-d281835a-76b3d1ec-36198a35",
+      "activityId": "283a685d-8895daa9-24492782-f9c6d193",
       "activityName": "PC-OO-Pinecone",
       "displayName": "Office Hours Session",
       "activityPath": "./PC-OO-Pinecone.md",
@@ -1013,7 +956,7 @@
       "duration": 60,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-07-01T20:55:25.402Z",
+      "createdAt": "2025-07-03T14:01:12.321Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
@@ -1023,7 +966,7 @@
       "urlAttachments": []
     },
     {
-      "activityId": "817e0e68-9185456f-47622260-3f395120",
+      "activityId": "2b869ab5-b60b385d-8917b116-f018ac74",
       "activityName": "PC-SS-Pinecone",
       "displayName": "Self Study Session",
       "activityPath": "./PC-SS-Pinecone.md",
@@ -1036,7 +979,7 @@
       "duration": 60,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-07-01T20:55:25.402Z",
+      "createdAt": "2025-07-03T14:01:12.321Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
@@ -1046,7 +989,7 @@
       "urlAttachments": []
     },
     {
-      "activityId": "7e44aa53-f159419a-42cfa5d0-04261623",
+      "activityId": "09d133af-5b2e5032-069e484f-3bea55cc",
       "activityName": "PC-RVCT-Pinecone",
       "displayName": "Pinecone Review Guide",
       "activityPath": "./PC-RVCT-Pinecone.md",
@@ -1059,7 +1002,7 @@
       "duration": 30,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-07-01T20:55:25.402Z",
+      "createdAt": "2025-07-03T14:01:12.321Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
@@ -1069,7 +1012,7 @@
       "urlAttachments": []
     },
     {
-      "activityId": "e5fb9125-4c6c473a-2dba8d5a-bfdd48c0",
+      "activityId": "fd9d5895-010a86d3-06159f60-91e337ec",
       "activityName": "PC-RVLEC-Pinecone",
       "displayName": "Pinecone Review",
       "activityPath": "./PC-RVLEC-Pinecone.md",
@@ -1082,7 +1025,7 @@
       "duration": 30,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-07-01T20:55:25.402Z",
+      "createdAt": "2025-07-03T14:01:12.321Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
