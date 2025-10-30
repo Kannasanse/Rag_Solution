@@ -1,3 +1,3 @@
 Activity Name: Self Study Session
-Activity URL: https://dev.azure.com/Revature-Technology/Technology-Engineering/_git/Building%20RAG%20Solutions%20with%20Pinecone?path=./review_content/PC-SS-Pinecone.md
-Activity Description: A self-study activity that allows associates to learn about Building RAG Solutions with Pinecone on their own
+Activity URL: ./review_content/PC-SS-Pinecone.md
+Activity Description: During this self-study session, you have the freedom to guide your own learning and practice on your own

@@ -9,26 +9,32 @@
           "title": "Pinecone Introduction",
           "topicActivities": [
             {
-              "activityId": "5f211cd5-cf913371-91f0c4a5-69de2d80",
+              "activityId": "e986d1ae-7a954219-f093e1e6-b5434bca",
               "activityName": "PC-CT-PineconeIntro",
               "displayName": "Pinecone Introduction",
               "activityURL": "https://medium.com/@mvsprvn/small-introduction-to-pinecone-eac08c591646",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Pinecone Introduction Guide",
+                  "description": "Additional resource for Pinecone Introduction.",
+                  "url": "https://medium.com/@mvsprvn/small-introduction-to-pinecone-eac08c591646"
+                }
+              ]
             }
           ]
         },
@@ -37,26 +43,32 @@
           "title": "Pinecone API and key permissions",
           "topicActivities": [
             {
-              "activityId": "328f2a21-33ba89fc-48a10dcc-c6927f5d",
+              "activityId": "c04edc2b-cc2abac3-d556fff2-55392e7e",
               "activityName": "PC-CT-PineconeAPIandKeyPermissions",
               "displayName": "Pinecone API and key permissions",
               "activityURL": "https://www.nightfall.ai/ai-security-101/pinecone-api-key",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Pinecone API and key permissions Guide",
+                  "description": "Additional resource for Pinecone API and key permissions.",
+                  "url": "https://www.nightfall.ai/ai-security-101/pinecone-api-key"
+                }
+              ]
             }
           ]
         },
@@ -65,26 +77,26 @@
           "title": "Pinecone console and SDK",
           "topicActivities": [
             {
-              "activityId": "730e9fa8-84944655-c0c1eb2d-623253cc",
+              "activityId": "d1f152d1-b5035ba9-8d43e895-8511add4",
               "activityName": "PC-CT-PineconeConsoleAndSDK",
               "displayName": "Pinecone console and SDK",
               "activityPath": "./written_content/PC-CT-PineconeConsoleAndSDK.md",
+              "activityURL": "",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
-              "artifactAttachments": [],
-              "urlAttachments": []
+              "artifactAttachments": []
             }
           ]
         },
@@ -93,26 +105,32 @@
           "title": "Index Management",
           "topicActivities": [
             {
-              "activityId": "7d3e2ab1-50486365-82ed85f1-1a533607",
+              "activityId": "70d952dd-dc953f80-d8c0af73-9353ebf8",
               "activityName": "PC-CT-IndexManagement",
               "displayName": "Index Management",
               "activityURL": "https://docs.pinecone.io/guides/manage-data/manage-indexes",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Index Management Guide",
+                  "description": "Additional resource for Index Management.",
+                  "url": "https://docs.pinecone.io/guides/manage-data/manage-indexes"
+                }
+              ]
             }
           ]
         },
@@ -121,26 +139,32 @@
           "title": "Pinecone Vector DB Algorithms",
           "topicActivities": [
             {
-              "activityId": "69d811d7-b17a33d6-e8c76d37-76ec6634",
+              "activityId": "21e0b717-1bf428a1-078e88be-f896ae5b",
               "activityName": "PC-CT-PineconeVectorDBAlgorithms",
               "displayName": "Pinecone Vector DB Algorithms",
               "activityURL": "https://www.pinecone.io/learn/a-developers-guide-to-ann-algorithms/",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Pinecone Vector DB Algorithms Guide",
+                  "description": "Additional resource for Pinecone Vector DB Algorithms.",
+                  "url": "https://www.pinecone.io/learn/a-developers-guide-to-ann-algorithms/"
+                }
+              ]
             }
           ]
         },
@@ -149,26 +173,32 @@
           "title": "Selecting the Distance Metric",
           "topicActivities": [
             {
-              "activityId": "75d3f5be-08763523-1888536e-68767c65",
+              "activityId": "e303e500-cb4f411a-ca8a965d-33f241e7",
               "activityName": "PC-CT-SelectingTheDistanceMetric",
               "displayName": "Selecting the Distance Metric",
               "activityURL": "https://www.pinecone.io/learn/vector-similarity/",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Selecting the Distance Metric Guide",
+                  "description": "Additional resource for Selecting the Distance Metric.",
+                  "url": "https://www.pinecone.io/learn/vector-similarity/"
+                }
+              ]
             }
           ]
         },
@@ -177,26 +207,32 @@
           "title": "Serverless Index and Pod-based index",
           "topicActivities": [
             {
-              "activityId": "de7f3fa2-b59313d3-57719849-d69c40e3",
+              "activityId": "8d8d8281-9ea509f9-679eccb9-65c381ec",
               "activityName": "PC-CT-ServerlessIndexandPodBasedIndex",
               "displayName": "Serverless Index and Pod-based index",
               "activityURL": "https://www.pinecone.io/blog/serverless/",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Serverless Index and Pod-based index Guide",
+                  "description": "Additional resource for Serverless Index and Pod-based index.",
+                  "url": "https://www.pinecone.io/blog/serverless/"
+                }
+              ]
             }
           ]
         },
@@ -205,26 +241,32 @@
           "title": "Creating an Index",
           "topicActivities": [
             {
-              "activityId": "2ef3a694-18d5404a-314f610b-5c16d71f",
+              "activityId": "bff97c10-91c08180-016fade4-e17328a4",
               "activityName": "PC-CT-CreatingIndex",
               "displayName": "Creating an Index",
               "activityURL": "https://docs.pinecone.io/guides/index-data/create-an-index",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Creating an Index Guide",
+                  "description": "Additional resource for Creating an Index.",
+                  "url": "https://docs.pinecone.io/guides/index-data/create-an-index"
+                }
+              ]
             }
           ]
         },
@@ -233,52 +275,58 @@
           "title": "Namespace",
           "topicActivities": [
             {
-              "activityId": "be1aba3e-c448abe3-6d43f580-280ab53e",
+              "activityId": "9be2ef92-0396ee8f-4514a025-8b2937f2",
               "activityName": "PC-CT-Namespace",
               "displayName": "Namespace",
               "activityURL": "https://docs.pinecone.io/troubleshooting/namespaces-vs-metadata-filtering",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Namespace Guide",
+                  "description": "Additional resource for Namespace.",
+                  "url": "https://docs.pinecone.io/troubleshooting/namespaces-vs-metadata-filtering"
+                }
+              ]
             }
           ]
         }
       ],
       "moduleActivities": [
         {
-          "activityId": "1e79f4a9-6c3bcbb7-af55c818-42dfd5c4",
+          "activityId": "4a03062e-6f4d0aed-231ac746-c7fc640b",
           "activityName": "PC-LEC-PineconeFundamentalsOverview",
           "displayName": "Pinecone Fundamentals Overview",
           "activityPath": "./lecture_notes/PC-LEC-PineconeFundamentalsOverview.md",
+          "activityURL": "",
           "activityType": "Lesson - Live Lecture",
           "type": "ACT0063",
-          "description": "Trainer-facing instructions to be used for lecturing on Building RAG Solutions with Pinecone",
+          "description": "During this live lecture, your Revature trainer will discuss concepts related to Building RAG Solutions with Pinecone",
           "instruction": "Attend the live lecture. Take notes and ask questions if you have any.",
           "trainerNotes": "",
           "duration": 60,
           "tags": [],
           "skills": [],
-          "createdAt": "2025-08-19T16:06:47.776Z",
+          "createdAt": "2025-10-30T20:54:20.827Z",
           "isReview": false,
           "isOptional": false,
           "maxScore": 0,
           "githubRepositoryUrl": "",
           "vsCodeExtensions": "",
-          "artifactAttachments": [],
-          "urlAttachments": []
+          "artifactAttachments": []
         }
       ]
     },
@@ -291,26 +339,26 @@
           "title": "Data Processing for Upsert",
           "topicActivities": [
             {
-              "activityId": "080df8fb-27cfce21-c8952174-969c490c",
+              "activityId": "38329ddf-9754f3a9-359d1a38-759dc523",
               "activityName": "PC-CT-DataProcessingForUpsert",
               "displayName": "Data Processing for Upsert",
               "activityPath": "./written_content/PC-CT-DataProcessingForUpsert.md",
+              "activityURL": "",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
-              "artifactAttachments": [],
-              "urlAttachments": []
+              "artifactAttachments": []
             }
           ]
         },
@@ -319,26 +367,32 @@
           "title": "Adding, Updating, Upserting and Deleting Vectors",
           "topicActivities": [
             {
-              "activityId": "20227753-7e4db9f8-80e97ac8-fd9d3f78",
+              "activityId": "056c5721-c59fa602-b9cd7975-3bc76f3c",
               "activityName": "PC-CT-VectorCRUD",
               "displayName": "Adding, Updating, Upserting and Deleting Vectors",
               "activityURL": "https://towardsdatascience.com/crud-with-pinecone-ee6b6f8b54e8/",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 15,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Adding, Updating, Upserting and Deleting Vectors Guide",
+                  "description": "Additional resource for Adding, Updating, Upserting and Deleting Vectors.",
+                  "url": "https://towardsdatascience.com/crud-with-pinecone-ee6b6f8b54e8/"
+                }
+              ]
             }
           ]
         },
@@ -347,26 +401,32 @@
           "title": "Adding Metadata",
           "topicActivities": [
             {
-              "activityId": "be153108-c48aac0e-2412a5d9-244a1abe",
+              "activityId": "e1841cff-a1ed1592-34dfccd6-905ed719",
               "activityName": "PC-CT-Metadata",
               "displayName": "Adding Metadata",
               "activityURL": "https://community.pinecone.io/t/creating-new-metadata-fields-on-an-existing-index/2882",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Adding Metadata Guide",
+                  "description": "Additional resource for Adding Metadata.",
+                  "url": "https://community.pinecone.io/t/creating-new-metadata-fields-on-an-existing-index/2882"
+                }
+              ]
             }
           ]
         },
@@ -375,26 +435,32 @@
           "title": "Querying the Index and Namespace",
           "topicActivities": [
             {
-              "activityId": "c8579167-9ffb11db-72cbfa81-93aeb489",
+              "activityId": "c7f072ef-5310f8f3-c0d0be6f-1036955f",
               "activityName": "PC-CT-QueryingIndexAndNamespace",
               "displayName": "Querying the Index and Namespace",
               "activityURL": "https://docs.pinecone.io/guides/search/search-overview",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Querying the Index and Namespace Guide",
+                  "description": "Additional resource for Querying the Index and Namespace.",
+                  "url": "https://docs.pinecone.io/guides/search/search-overview"
+                }
+              ]
             }
           ]
         },
@@ -403,26 +469,32 @@
           "title": "Metadata Filtering",
           "topicActivities": [
             {
-              "activityId": "ed23815f-496f389b-6d6a80d6-02ae0713",
+              "activityId": "26bd6fd2-c23b8624-471b0e30-f23379cf",
               "activityName": "PC-CT-MetadataFiltering",
               "displayName": "Metadata Filtering",
               "activityURL": "https://docs.pinecone.io/guides/search/filter-by-metadata",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 10,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Metadata Filtering Guide",
+                  "description": "Additional resource for Metadata Filtering.",
+                  "url": "https://docs.pinecone.io/guides/search/filter-by-metadata"
+                }
+              ]
             }
           ]
         },
@@ -431,26 +503,26 @@
           "title": "Backup and Collections Overview",
           "topicActivities": [
             {
-              "activityId": "1c8c07ee-cb9c3089-fd4ff945-00e492eb",
+              "activityId": "035b45f9-19fae6cb-1ddfca94-bd76952d",
               "activityName": "PC-CT-BackupAndCollections",
               "displayName": "Backup and Collections Overview",
               "activityPath": "./written_content/PC-CT-BackupAndCollections.md",
+              "activityURL": "",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
-              "artifactAttachments": [],
-              "urlAttachments": []
+              "artifactAttachments": []
             }
           ]
         },
@@ -459,121 +531,194 @@
           "title": "Performance Optimization",
           "topicActivities": [
             {
-              "activityId": "723fbfe0-c549266a-90bbbe88-686adc22",
+              "activityId": "85c65721-48aedfaf-afc7cc1f-19d35898",
               "activityName": "PC-CT-PerformanceOptimization",
               "displayName": "Performance Optimization",
               "activityURL": "https://docs.pinecone.io/troubleshooting/best-practices",
               "activityType": "Lesson - Learning Content",
               "type": "ACT0062",
-              "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+              "description": "This written lesson covers concepts related to Building RAG Solutions with Pinecone",
               "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
               "trainerNotes": "",
               "duration": 5,
               "tags": [],
               "skills": [],
-              "createdAt": "2025-08-19T16:06:47.776Z",
+              "createdAt": "2025-10-30T20:54:20.827Z",
               "isReview": false,
               "isOptional": false,
               "maxScore": 0,
               "githubRepositoryUrl": "",
               "vsCodeExtensions": "",
               "artifactAttachments": [],
-              "urlAttachments": []
+              "urlAttachments": [
+                {
+                  "name": "Performance Optimization Guide",
+                  "description": "Additional resource for Performance Optimization.",
+                  "url": "https://docs.pinecone.io/troubleshooting/best-practices"
+                }
+              ]
             }
           ]
         }
       ],
-      "moduleActivities": []
+      "moduleActivities": [
+        {
+          "activityId": "ff54ac45-878ef16c-00902d6a-83688543",
+          "activityName": "PC-AM-UpsertingData",
+          "displayName": "Upserting the data into the pincone Index",
+          "activityPath": "./assignments/PC-AM-UpsertingData.md",
+          "activityURL": "",
+          "activityType": "Assignment",
+          "type": "ACT009",
+          "description": "This activity will give you a chance to get hands-on practice",
+          "instruction": "Complete the assignment. Use the provided instructions and examples to guide you.",
+          "trainerNotes": "",
+          "duration": 30,
+          "tags": [],
+          "skills": [],
+          "createdAt": "2025-10-30T20:54:20.827Z",
+          "isReview": false,
+          "isOptional": false,
+          "maxScore": 0,
+          "githubRepositoryUrl": "",
+          "vsCodeExtensions": "",
+          "artifactAttachments": []
+        },
+        {
+          "activityId": "a8095431-9029e32a-90efb4d9-f98c1c1a",
+          "activityName": "PC-AM-SemanticSearchPinecone",
+          "displayName": "Semantic search using pinecone",
+          "activityPath": "./assignments/PC-AM-SemanticSearch.md",
+          "activityURL": "",
+          "activityType": "Assignment",
+          "type": "ACT009",
+          "description": "This activity will give you a chance to get hands-on practice",
+          "instruction": "Complete the assignment. Use the provided instructions and examples to guide you.",
+          "trainerNotes": "",
+          "duration": 60,
+          "tags": [],
+          "skills": [],
+          "createdAt": "2025-10-30T20:54:20.827Z",
+          "isReview": false,
+          "isOptional": false,
+          "maxScore": 0,
+          "githubRepositoryUrl": "",
+          "vsCodeExtensions": "",
+          "artifactAttachments": []
+        },
+        {
+          "activityId": "70758027-bbe3c179-7033048a-9469f47c",
+          "activityName": "PC-LEC-PineconeOperationsOverview",
+          "displayName": "Pinecone Operations Overview",
+          "activityPath": "./lecture_notes/PC-LEC-PineconeOperationsOverview.md",
+          "activityURL": "",
+          "activityType": "Lesson - Live Lecture",
+          "type": "ACT0063",
+          "description": "During this live lecture, your Revature trainer will discuss concepts related to Building RAG Solutions with Pinecone",
+          "instruction": "Attend the live lecture. Take notes and ask questions if you have any.",
+          "trainerNotes": "",
+          "duration": 60,
+          "tags": [],
+          "skills": [],
+          "createdAt": "2025-10-30T20:54:20.827Z",
+          "isReview": false,
+          "isOptional": false,
+          "maxScore": 0,
+          "githubRepositoryUrl": "",
+          "vsCodeExtensions": "",
+          "artifactAttachments": []
+        }
+      ]
     }
   ],
   "unitActivities": [
     {
-      "activityId": "836177ed-87386f33-e92fb819-899809ea",
+      "activityId": "82700aef-05530901-fef33962-f8d06fe4",
       "activityName": "PC-OO-Pinecone",
       "displayName": "Office Hours Session",
       "activityPath": "./review_content/PC-OO-Pinecone.md",
+      "activityURL": "",
       "activityType": "Office Hours",
       "type": "ACT013",
-      "description": "A session where associates can ask questions about Building RAG Solutions with Pinecone and get help from trainers or peers",
+      "description": "During this office hour session, you can ask questions and get help from your trainer or peers",
       "instruction": "Attend the office hours session. Ask questions and get help from trainers or peers.",
       "trainerNotes": "",
       "duration": 60,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-08-19T16:06:47.776Z",
+      "createdAt": "2025-10-30T20:54:20.827Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
       "githubRepositoryUrl": "",
       "vsCodeExtensions": "",
-      "artifactAttachments": [],
-      "urlAttachments": []
+      "artifactAttachments": []
     },
     {
-      "activityId": "45502764-fc7e08ed-8fd8adc4-93e3f750",
+      "activityId": "a0a8fe42-ac197550-e1123202-c1cd1449",
       "activityName": "PC-SS-Pinecone",
       "displayName": "Self Study Session",
       "activityPath": "./review_content/PC-SS-Pinecone.md",
+      "activityURL": "",
       "activityType": "Self Study",
       "type": "ACT012",
-      "description": "A self-study activity that allows associates to learn about Building RAG Solutions with Pinecone on their own",
+      "description": "During this self-study session, you have the freedom to guide your own learning and practice on your own",
       "instruction": "Study the material on your own. Take notes and ask your peers any questions that come up.",
       "trainerNotes": "",
       "duration": 60,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-08-19T16:06:47.776Z",
+      "createdAt": "2025-10-30T20:54:20.827Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
       "githubRepositoryUrl": "",
       "vsCodeExtensions": "",
-      "artifactAttachments": [],
-      "urlAttachments": []
+      "artifactAttachments": []
     },
     {
-      "activityId": "1eb291a5-83d80817-4138739f-9a2f7d15",
+      "activityId": "dd4f9b5b-00d7cb70-bccde2b8-0a6c7b4d",
       "activityName": "PC-RVCT-Pinecone",
       "displayName": "Pinecone Review Guide",
       "activityPath": "./review_content/PC-RVCT-Pinecone.md",
+      "activityURL": "",
       "activityType": "Lesson - Learning Content",
       "type": "ACT0062",
-      "description": "A written lesson that contains information about topic(s) in Building RAG Solutions with Pinecone, including description, examples, and a summary",
+      "description": "This written lesson covers previously covered concepts related to Building RAG Solutions with Pinecone",
       "instruction": "Read the lesson content. If applicable, try out some of the coding examples on your own.",
       "trainerNotes": "",
       "duration": 30,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-08-19T16:06:47.776Z",
+      "createdAt": "2025-10-30T20:54:20.827Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
       "githubRepositoryUrl": "",
       "vsCodeExtensions": "",
-      "artifactAttachments": [],
-      "urlAttachments": []
+      "artifactAttachments": []
     },
     {
-      "activityId": "e8b7af3b-0f2ce8d2-14b11c84-e47ef314",
+      "activityId": "e0f5a07d-62564fc6-97a70334-8f4c270a",
       "activityName": "PC-RVLEC-Pinecone",
       "displayName": "Pinecone Review",
       "activityPath": "./review_content/PC-RVLEC-Pinecone.md",
+      "activityURL": "",
       "activityType": "Lesson - Live Lecture",
       "type": "ACT0063",
-      "description": "Trainer-facing instructions to be used for lecturing on Building RAG Solutions with Pinecone",
+      "description": "During this live lecture, your Revature trainer will discuss previously covered concepts related to Building RAG Solutions with Pinecone",
       "instruction": "Attend the live lecture. Take notes and ask questions if you have any.",
       "trainerNotes": "",
       "duration": 30,
       "tags": [],
       "skills": [],
-      "createdAt": "2025-08-19T16:06:47.776Z",
+      "createdAt": "2025-10-30T20:54:20.827Z",
       "isReview": true,
       "isOptional": false,
       "maxScore": 0,
       "githubRepositoryUrl": "",
       "vsCodeExtensions": "",
-      "artifactAttachments": [],
-      "urlAttachments": []
+      "artifactAttachments": []
     }
   ],
   "id": "4e7b4037-ca8ab6b8-5d880b44-6a6b807b",
